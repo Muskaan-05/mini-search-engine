@@ -1,0 +1,9 @@
+Python is a popular programming language used for machine learning and data science.
+
+Data structures like arrays, linked lists, and hash maps are important for coding interviews.
+
+Machine learning helps computers learn from data and improve performance.
+
+Google search engine uses advanced algorithms to rank web pages.
+
+Python dictionaries are useful for fast searching and indexing data.
